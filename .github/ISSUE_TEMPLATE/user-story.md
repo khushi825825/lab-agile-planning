@@ -1,0 +1,16 @@
+---
+name: user story
+about: This template is for creating user stories
+title: ''
+labels: ''
+assignees: ''
+
+---
+
+**As a**[role]
+**I need**[function]
+**so that**[benefit]
+###Details and Assumptions:
+*[document what you know]
+
+###Acceptance criteria:
